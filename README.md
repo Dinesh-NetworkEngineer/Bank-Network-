@@ -7,7 +7,9 @@ Packet Tracer**. The project models a bank with a Head Office (HQ), a
 DMZ, a protected internal server zone, and three branches: **Chennai,
 Bangalore, and Mumbai**.
 
-![Bank Branch Network topology]
+[Bank Branch Network topology]
+<img width="1300" height="606" alt="BANK NETWORK WITH 3 BRANCH" src="https://github.com/user-attachments/assets/04e252a8-f121-4cdf-bb30-cc4b1b88ffad" />
+
 
 ## 1. Project Overview
 
