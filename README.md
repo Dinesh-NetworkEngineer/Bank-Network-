@@ -1,4 +1,4 @@
-[README_Bank_Branch_Network 1.md](https://github.com/user-attachments/files/34852492/README_Bank_Branch_Network.1.md)
+[README_Bank_Branch_Network 1.md]
 
 # Bank Branch Network -- Cisco Packet Tracer Project
 
@@ -7,7 +7,7 @@ Packet Tracer**. The project models a bank with a Head Office (HQ), a
 DMZ, a protected internal server zone, and three branches: **Chennai,
 Bangalore, and Mumbai**.
 
-![Bank Branch Network topology](assets/bank-branch-network-topology.png)
+![Bank Branch Network topology]
 
 ## 1. Project Overview
 
