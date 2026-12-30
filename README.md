@@ -289,11 +289,3 @@ bank-branch-network/
 └── assets/
     └── bank-branch-network-topology.png
 ```
-
-## Disclaimer
-
-This project is created for learning and demonstration using Cisco
-Packet Tracer. It is not a certified banking security architecture and
-must not be deployed in a real financial environment without
-professional redesign, security assessment, and compliance review.
-oading README_Bank_Branch_Network 1.md…]()
